@@ -11,3 +11,5 @@ quando viene chiamato super () viene chiamato il costruttore suddetto ed accade 
 
 1) viene creato l'oggetto this
 2) vengono assegnate le props tramite this.props
+
+git remote add origin https://github.com/Luca-Liseros-Ferrari/react_basics.git
