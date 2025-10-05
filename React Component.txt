@@ -1,0 +1,13 @@
+REACT COMPONENT
+
+Ha un costruttore simile a questo: 
+class Component {
+	constructor (props) {
+	this.props =props;
+	this.state=null;
+	}
+}
+quando viene chiamato super () viene chiamato il costruttore suddetto ed accade questo:
+
+1) viene creato l'oggetto this
+2) vengono assegnate le props tramite this.props
